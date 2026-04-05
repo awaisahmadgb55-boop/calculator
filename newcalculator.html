@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Awais Calculator</title>
+<link rel="stylesheet" href="newcalcitor.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <div class="logo">AWAIS AHMAD</div>
+    <div class="profile">
+        <img src="Gemini_Generated_Image_swx1fqswx1fqswx1.png" alt="Profile">
+    </div>
+</nav>
+
+<!-- MAIN -->
+<div class="container">
+
+    <div class="calculator">
+
+        <input type="text" id="display">
+
+        <div class="row">
+            <button onclick="clearDisplay()">C</button>
+            <button onclick="deleteLast()">⌫</button>
+        </div>
+
+        <div class="row">
+            <button onclick="addToDisplay('+')">+</button>
+            <button onclick="addToDisplay('7')">7</button>
+            <button onclick="addToDisplay('8')">8</button>
+            <button onclick="addToDisplay('9')">9</button>
+        </div>
+
+        <div class="row">
+            <button onclick="addToDisplay('-')">-</button>
+            <button onclick="addToDisplay('4')">4</button>
+            <button onclick="addToDisplay('5')">5</button>
+            <button onclick="addToDisplay('6')">6</button>
+        </div>
+
+        <div class="row">
+            <button onclick="addToDisplay('*')">*</button>
+            <button onclick="addToDisplay('1')">1</button>
+            <button onclick="addToDisplay('2')">2</button>
+            <button onclick="addToDisplay('3')">3</button>
+        </div>
+
+        <div class="row">
+            <button onclick="addToDisplay('/')">/</button>
+            <button onclick="addToDisplay('%')">%</button>
+            <button onclick="addToDisplay('0')">0</button>
+            <button onclick="calculate()">=</button>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="newcalculator.js"></script>
+</body>
+</html>
